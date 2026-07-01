@@ -1,0 +1,6 @@
+{
+  "name": "Python文生图自动化工作流工作台",
+  "description": "模块化Python自动化文生图(T2I)工作流工作台，具有可视化步骤流程图、实时生成仿真、多文件编辑以及一键打包下载完整Python工程功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
